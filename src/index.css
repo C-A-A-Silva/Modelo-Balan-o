@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Smooth directional process flow animation on PFD pipe lines */
+@keyframes pfd-flow-dash {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.pfd-flow-animated {
+  stroke-dasharray: 8 4;
+  animation: pfd-flow-dash 1.2s linear infinite;
+}
+
+.pfd-flow-slow {
+  stroke-dasharray: 7 5;
+  animation: pfd-flow-dash 2.1s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pfd-flow-animated,
+  .pfd-flow-slow {
+    animation: none;
+  }
+}

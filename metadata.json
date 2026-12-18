@@ -1,0 +1,6 @@
+{
+  "name": "UsinaFlow — Balanço de Massa e Energia Sucroenergético",
+  "description": "Plataforma de engenharia química e automação para simulação completa de balanço de massa, energia e vapor IAPWS-IF97 em usinas de açúcar de cana com fluxogramas PFD interativos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
